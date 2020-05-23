@@ -1,6 +1,7 @@
 ## Requirements
 
 This plugin requires Craft CMS 3.0.0-beta.23 or later.
+You also need an [Oh Dear](https://ohdear.app/) account and have at least one site being monitored there.
 
 ## Installation
 
