@@ -15,3 +15,9 @@ To install the plugin, follow these instructions.
         composer require webhub-works/craft-ohdear
 
 3. In the Control Panel, go to Settings → Plugins and click the “Install” button for Oh Dear.
+
+## Configuring Oh Dear
+
+Go to the settings page and paste your Oh Dear API key. (You can create a token [here](https://ohdear.app/user-settings/api).) You can choose from the sites of all teams that your personal Oh Dear account belongs to.
+
+Currently there is no multi-site support. You can only connect to a single Oh Dear site from one Craft installation. Multi-site support is on our Roadmap. Let us know if you desperately need it.
