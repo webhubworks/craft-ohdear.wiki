@@ -1,2 +1,2 @@
-- [Intro](https://github.com/webhub-works/craft-ohdear/wiki)
-- Installation
+- [Intro](https://github.com/webhub-works/craft-ohdear/wiki/Intro)
+- [Getting started](https://github.com/webhub-works/craft-ohdear/wiki/Getting-started
