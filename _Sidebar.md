@@ -1,2 +1,2 @@
-- [Intro](https://github.com/webhub-works/craft-ohdear/wiki/Intro)
+- [Intro](https://github.com/webhub-works/craft-ohdear/wiki)
 - [Getting started](https://github.com/webhub-works/craft-ohdear/wiki/Getting-started)
