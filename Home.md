@@ -2,7 +2,7 @@
 
 Integrate Oh Dear into Craft CMS.
 
-![Oh Dear overview](../../blob/master/resources/img/screenshots/overview.jpg)
+![Oh Dear overview](../blob/master/resources/img/screenshots/overview.jpg)
 
 ## Oh Dear Overview
 
