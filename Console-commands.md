@@ -1,4 +1,4 @@
-![Craft Oh Dear CLI](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg)
+![Craft Oh Dear CLI](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg)
 
 # List maintenance periods
 
