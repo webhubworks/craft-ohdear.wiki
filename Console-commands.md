@@ -10,7 +10,7 @@ Retrieve all past, active and scheduled maintenance periods by using the followi
 
 # Start and stop maintenance periods
 
-> You may use these commands during deployment in order avoid Oh Dear notifications.
+> You may use these commands during deployment in order to avoid Oh Dear notifications.
 
 Start a maintenance period by using the the following command:
 
