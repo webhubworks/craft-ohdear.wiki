@@ -3,6 +3,8 @@ On the overview page you can see all checks and their status. You can
 - request new check runs
 - go to the latest report.
 
+The overview cards are polling the new status every couple of seconds.
+
 ![Craft Oh Dear Overview](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/overview.png)
 
 ## Widget
