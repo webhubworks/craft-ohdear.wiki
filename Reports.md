@@ -10,12 +10,12 @@ You may have a look into the [Oh Dear documentation about the Uptime check](http
 
 # Broken Links
 
-The list shows all broken links reported by Oh Dear. The plugin tries to find the corresponding element edit page where you may fix the broken link. Once the respective element has been saved it is marked as `Pending` until Oh Dear runs the next scheduled Broken Links check. You may also request a new run manually.
+The list shows all broken links reported by Oh Dear. The plugin tries to find the corresponding element edit page, where you may fix the broken link. Once the respective element has been saved it is marked as `Pending` until Oh Dear runs the next scheduled Broken Links check. You may also request a new run manually.
 
 Broken links are all links that match the following criteria:
 
-- The HTTP status code is not a `HTTP/2xx` or `HTTP/3xx`
-- The page took longer than 5 seconds to load
+- The HTTP status code is not a `HTTP/2xx` or `HTTP/3xx`.
+- The page took longer than 5 seconds to load.
 
 Oh Dear crawls all internal and external links found on your site. You can exclude external links from crawling on the Oh Dear settings page.
 
@@ -27,7 +27,7 @@ You may have a look into the [Oh Dear documentation about the Broken Links check
 
 Read about Mixed Content on [MDN](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content).
 
-Similar to the Broken Links report this list shows all occurrences of Mixed Content found on your site along with the content type and the corresponding element edit page where you may fix the Mixed Content issue.
+Similar to the Broken Links report this list shows all occurrences of Mixed Content found on your site along with the content type and the corresponding element edit page, where you may fix the Mixed Content issue.
 
 You may have a look into the [Oh Dear documentation about the Mixed Content check](https://ohdear.app/docs/general/mixed-content) for further information.
 
