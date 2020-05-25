@@ -12,8 +12,6 @@ Retrieve all past, active and scheduled maintenance periods by using the followi
 <img width="750" alt="CLI" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg">
 </a>
 
-> You may use these commands during deployment in order to avoid Oh Dear notifications.
-
 Start a maintenance period by using the the following command:
 
 ```bash
@@ -31,6 +29,8 @@ Stop a maintenance period by using the the following command:
 ```
 
 This command sets the end date of the currently active maintenance period to now. (It doesn't delete it.)
+
+**Pro tip:** You may use these commands during deployment in order to avoid Oh Dear notifications.
 
 # Enable and disable checks
 
