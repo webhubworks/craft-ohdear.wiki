@@ -10,7 +10,7 @@
   - [Broken Links](https://github.com/webhub-works/craft-ohdear/wiki/Reports#broken-links)
   - [Mixed Content](https://github.com/webhub-works/craft-ohdear/wiki/Reports#mixed-content)
   - [Certificate Health](https://github.com/webhub-works/craft-ohdear/wiki/Reports#certificate-health)
-- [CLI](https://github.com/webhub-works/craft-ohdear/wiki/Cli)
+- [Console commands](https://github.com/webhub-works/craft-ohdear/wiki/Cli)
   - [List maintenance periods]()
   - [Start/stop maintenance periods]()
   - [Enable/disable checks]()
