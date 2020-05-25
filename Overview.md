@@ -5,11 +5,11 @@ On the overview page you can see all checks and their status. You can
 
 The overview cards are polling the new status every couple of seconds.
 
-![Craft Oh Dear Overview](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/overview.png)
+![Craft Oh Dear Overview](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.png)
 
 ## Widget
 With the widget you have all checks at a glance. You can configure the time period for the uptime calculation and which check types you want to display.
 
 **Pro tip:** You may compare the uptime percentage of the last 12 months with the agreed upon percentage in your [SLA](https://en.wikipedia.org/wiki/Service-level_agreement), just sayin' :)
 
-![Craft Oh Dear Widget](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/widget.jpg)
+![Craft Oh Dear Widget](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/widget.jpg)
