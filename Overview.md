@@ -1,11 +1,11 @@
 On the overview page you can see all checks and their status. You can
-- enable/disable checks
-- request new check runs
+- enable/disable checks,
+- request new check runs, and
 - go to the latest report.
 
 The overview cards are polling the new status every couple of seconds.
 
-![Craft Oh Dear Overview](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.png)
+![Craft Oh Dear Overview](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.jpg)
 
 ## Widget
 With the widget you have all checks at a glance. You can configure the time period for the uptime calculation and which check types you want to display.
