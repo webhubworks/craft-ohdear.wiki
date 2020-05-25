@@ -4,9 +4,14 @@
 
 **Usage**
 - [Overview](https://github.com/webhub-works/craft-ohdear/wiki/Overview)
+  - [Dashboard widget]()
 - [Reports](https://github.com/webhub-works/craft-ohdear/wiki/Reports)
   - [Uptime]()
   - [Broken Links]()
   - [Mixed Content]()
   - [Certificate Health]()
 - [CLI](https://github.com/webhub-works/craft-ohdear/wiki/Cli)
+  - [List maintenance periods]()
+  - [Start/stop maintenance periods]()
+  - [Enable/disable checks]()
+  - [Request new check runs]()
