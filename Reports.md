@@ -46,5 +46,5 @@ The Certificate Health report displays information about the certificate and all
 You may have a look into the [Oh Dear documentation about the Certificate Health check](https://ohdear.app/docs/general/certificate-health) for further information.
 
 <a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg">
-<img alt="Certificate Health" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshotscertificate-health.jpg">
+<img alt="Certificate Health" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg">
 </a>
