@@ -19,7 +19,7 @@ Broken links are all links that match the following criteria:
 - The HTTP status code is not a `HTTP/2xx` or `HTTP/3xx`.
 - The page took longer than 5 seconds to load.
 
-Oh Dear crawls all internal and external links found on your site. You can exclude external links from crawling on the Oh Dear settings page.
+**Pro tip:** Oh Dear can crawl internal *and* external links found on your site. You can enable external link crawling on the Oh Dear settings page for the specific site.
 
 You may have a look into the [Oh Dear documentation about the Broken Links check](https://ohdear.app/docs/general/broken-links) for further information.
 
