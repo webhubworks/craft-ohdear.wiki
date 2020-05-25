@@ -4,7 +4,7 @@
 
 **Usage**
 - [Overview](https://github.com/webhub-works/craft-ohdear/wiki/Overview)
-  - [Dashboard widget]()
+  - [Dashboard widget](https://github.com/webhub-works/craft-ohdear/wiki/Overview#widget)
 - [Reports](https://github.com/webhub-works/craft-ohdear/wiki/Reports)
   - [Uptime]()
   - [Broken Links]()
