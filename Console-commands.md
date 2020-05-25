@@ -1,5 +1,3 @@
-![Craft Oh Dear CLI](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg)
-
 # List maintenance periods
 
 Retrieve all past, active and scheduled maintenance periods by using the following command:
@@ -9,6 +7,10 @@ Retrieve all past, active and scheduled maintenance periods by using the followi
 ```
 
 # Start and stop maintenance periods
+
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg">
+<img width="750" alt="CLI" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg">
+</a>
 
 > You may use these commands during deployment in order to avoid Oh Dear notifications.
 
