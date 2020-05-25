@@ -6,7 +6,7 @@ The Uptime report displays a heatmap diagram of the last 365 days. Hovering the 
 
 You may have a look into the [Oh Dear documentation about the Uptime check](https://ohdear.app/docs/general/uptime) for further information.
 
-![Craft Oh Dear Uptime Report](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/uptime.gif)
+![Craft Oh Dear Uptime Report](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/uptime.gif)
 
 # Broken Links
 
@@ -21,7 +21,7 @@ Oh Dear crawls all internal and external links found on your site. You can exclu
 
 You may have a look into the [Oh Dear documentation about the Broken Links check](https://ohdear.app/docs/general/broken-links) for further information.
 
-![Craft Oh Dear Broken Links Report](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/broken-links.jpg)
+![Craft Oh Dear Broken Links Report](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/broken-links.jpg)
 
 # Mixed Content
 
@@ -31,7 +31,7 @@ Similar to the Broken Links report this list shows all occurrences of Mixed Cont
 
 You may have a look into the [Oh Dear documentation about the Mixed Content check](https://ohdear.app/docs/general/mixed-content) for further information.
 
-![Craft Oh Dear Mixed Content Report](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/mixed-content-empty.jpg)
+![Craft Oh Dear Mixed Content Report](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/mixed-content-empty.jpg)
 
 # Certificate Health
 
@@ -39,4 +39,4 @@ The Certificate Health report displays information about the certificate and all
 
 You may have a look into the [Oh Dear documentation about the Certificate Health check](https://ohdear.app/docs/general/certificate-health) for further information.
 
-![Craft Oh Dear Certificate Health Report](https://github.com/webhub-works/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg)
+![Craft Oh Dear Certificate Health Report](https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg)
