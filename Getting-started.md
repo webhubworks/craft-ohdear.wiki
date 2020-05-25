@@ -1,6 +1,6 @@
 ## Requirements
 
-This plugin requires Craft CMS 3.0.0-beta.23 or later.
+The Craft Oh Dear plugin requires Craft CMS 3.0.0-beta.23 or later.
 You also need an [Oh Dear](https://ohdear.app/) account and have at least one site being monitored there.
 
 ## Installation
@@ -13,7 +13,7 @@ To install the plugin, follow these instructions.
 
 2. Then tell Composer to load the plugin:
 
-        composer require webhub-works/craft-ohdear
+        composer require webhubworks/craft-ohdear
 
 3. In the Control Panel, go to Settings → Plugins and click the “Install” button for Oh Dear.
 
