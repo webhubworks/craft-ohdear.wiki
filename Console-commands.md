@@ -34,9 +34,12 @@ This command sets the end date of the currently active maintenance period to now
 
 # Enable and disable checks
 
-Enable and disable individual checks by using the following command:
+Enable and disable all or individual checks by using the following commands:
 
 ```bash
+# Enable all available check types
+./craft ohdear/check/enable
+
 # Enable the Uptime check
 ./craft ohdear/check/enable -t uptime
 
@@ -49,6 +52,9 @@ Enable and disable individual checks by using the following command:
 Request new check runs by using the following command:
 
 ```bash
+# Request new runs for all check types
+./craft ohdear/check/request-run
+
 # Request new Uptime check run
 ./craft ohdear/check/request-run -t uptime
 
