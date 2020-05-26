@@ -2,7 +2,7 @@
 
 Integrate Oh Dear into Craft CMS.
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.jpg">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.jpg?raw=true">
 <img alt="Overview" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/overview.jpg">
 </a>
 
