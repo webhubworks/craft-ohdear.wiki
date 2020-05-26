@@ -8,7 +8,7 @@ Retrieve all past, active and scheduled maintenance periods by using the followi
 
 # Start and stop maintenance periods
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg?raw=true">
 <img width="750" alt="CLI" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/cli.jpg">
 </a>
 
