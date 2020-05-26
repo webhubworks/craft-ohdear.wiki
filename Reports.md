@@ -6,7 +6,7 @@ The Uptime report displays a heatmap diagram of the last 365 days. Hovering the 
 
 You may have a look into the [Oh Dear documentation about the Uptime check](https://ohdear.app/docs/general/uptime) for further information.
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/uptime.gif">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/uptime.gif?raw=true">
 <img alt="Uptime" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/uptime.gif">
 </a>
 
@@ -23,7 +23,7 @@ Broken links are all links that match the following criteria:
 
 You may have a look into the [Oh Dear documentation about the Broken Links check](https://ohdear.app/docs/general/broken-links) for further information.
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/broken-links.jpg">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/broken-links.jpg?raw=true">
 <img alt="Broken Links" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/broken-links.jpg">
 </a>
 
@@ -35,7 +35,7 @@ Similar to the Broken Links report this list shows all occurrences of Mixed Cont
 
 You may have a look into the [Oh Dear documentation about the Mixed Content check](https://ohdear.app/docs/general/mixed-content) for further information.
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/mixed-content-empty.jpg">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/mixed-content-empty.jpg?raw=true">
 <img alt="Mixed Content" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/mixed-content-empty.jpg">
 </a>
 
@@ -45,6 +45,6 @@ The Certificate Health report displays information about the certificate and all
 
 You may have a look into the [Oh Dear documentation about the Certificate Health check](https://ohdear.app/docs/general/certificate-health) for further information.
 
-<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg">
+<a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg?raw=true">
 <img alt="Certificate Health" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg">
 </a>
