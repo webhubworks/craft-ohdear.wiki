@@ -5,6 +5,7 @@ The Oh Dear plugin comes with a couple of built-in health checks that are ready 
 - Email Connection Settings
 - Failed Queue Jobs
 - Server Requirements
+- and more...
 
 # Enabling built-in checks
 
