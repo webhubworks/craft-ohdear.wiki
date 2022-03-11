@@ -48,3 +48,11 @@ You may have a look into the [Oh Dear documentation about the Certificate Health
 <a href="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg?raw=true">
 <img alt="Certificate Health" src="https://github.com/webhubworks/craft-ohdear/blob/master/resources/img/screenshots/certificate-health.jpg">
 </a>
+
+# Application health
+
+...
+
+# Performance
+
+...
