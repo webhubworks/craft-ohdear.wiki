@@ -23,6 +23,6 @@ To install the plugin, follow these instructions.
 
 ## Configuring Oh Dear
 
-Go to the settings page and paste your Oh Dear API key. (You can create a token [here](https://ohdear.app/user-settings/api).) You can choose from the sites of all teams that your personal Oh Dear account belongs to.
+Go to the plugin's settings page and paste your Oh Dear API token and site ID. Once you did that, you may activate the Application Health feature by copying the Health Report URL from Craft to Oh Dear, and applying Oh Dear's Health Check Secret to the plugin's settings.
 
-Currently there is no multi-site support. You can only connect to a single Oh Dear site from one Craft installation. Multi-site support is on our Roadmap. Let us know if you desperately need it.
+Currently there is no multi-site support. You can connect to a single Oh Dear site from one Craft installation. Multi-site support is on our roadmap. Let us know if you desperately need it.
