@@ -30,3 +30,67 @@ return [
 ```
 
 Most checks are configurable in some way, but all options have sensible defaults. Try to use your IDE auto-completion to discover other checks and their config options. For convenience, all checks are discoverable through the `Check` class.
+
+# Custom checks
+
+The plugin provides an API to create custom checks. Maybe you have an external service whose connection you want to check.
+
+You may create your first own check in 4 steps.
+
+A check is a single class that extends the plugin's `Check` class. You can put your custom checks anywhere you want but let's assume you put them into `config/ohdear/`.
+
+1. First, create that folder
+
+```
+mkdir -p config/ohdear
+```
+
+2. You have to tell Composer to auto-load that location by putting the following into your `composer.json`:
+
+```
+  "autoload": {
+    "psr-4": {
+      "ohdear\\": "config/ohdear/"
+    }
+  },
+```
+
+3. Finally, create a PHP class with the following content in that folder. You are free to return any instance of `CheckResult` from the `run()` method. You might refer to the implementation of the built-in checks for further guidance.
+
+<details><summary>View code</summary>
+
+```php
+<?php
+
+namespace ohdear;
+
+use OhDear\HealthCheckResults\CheckResult;
+use webhubworks\ohdear\health\checks\Check;
+
+class MyCustomCheck extends Check
+{
+    public function run(): CheckResult
+    {
+        return new CheckResult(
+            name: 'Custom check',
+            label: 'My very own custom check',
+            notificationMessage: 'Some longer message that describes the status',
+            shortSummary: 'terse',
+            status: CheckResult::STATUS_OK,
+//            status: CheckResult::STATUS_WARNING,
+//            status: CheckResult::STATUS_FAILED,
+//            status: CheckResult::STATUS_CRASHED,
+//            status: CheckResult::STATUS_SKIPPED,
+            meta: [
+                'key1' => 'meta entries are shown',
+                'key2' => 'in the check details',
+            ]
+        );
+    }
+}
+
+```
+
+</details>
+
+4. Add that check to the plugin config with `ohdear\MyCustomCheck::new()`.
