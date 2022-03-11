@@ -11,11 +11,15 @@ To install the plugin, follow these instructions.
 
         cd /path/to/project
 
-2. Then tell Composer to load the plugin:
+2. Then tell Composer to load the plugin. (Having trouble?)
 
         composer require webhubworks/craft-ohdear
 
-3. In the Control Panel, go to Settings → Plugins and click the “Install” button for Oh Dear.
+3. Install and enable the plugin:
+
+        ./craft plugin/install ohdear && ./craft plugin/enable ohdear
+
+   OR: In the Control Panel, go to Settings → Plugins and click the “Install” button for Oh Dear.
 
 ## Configuring Oh Dear
 
