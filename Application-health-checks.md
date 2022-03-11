@@ -1,4 +1,4 @@
-The Oh Dear plugin comes with a couple of built-in health checks that are ready to use. Make sure you configured the health checks in the settings before you proceed. This are some of the built-in checks:
+The Oh Dear plugin comes with a couple of built-in health checks that are ready to use. Make sure you configured the health checks in the settings before you proceed. Some of the built-in checks are:
 
 - Used Disk Space
 - Available Updates
