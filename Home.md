@@ -15,9 +15,6 @@ With Oh Dear you don‘t just monitor your homepage but your entire website. Oh 
 To learn more about the features visit the plugin store page.
 
 ## Oh Dear Roadmap
-
-- Add Oh Dear performance monitoring
-- Manage status page updates directly from the Control Panel
 - Multi-site support
-- Optimizing the element edit workflow for broken links and mixed content
-- Translate the plug-in to German (let us know which language you‘d like to see)
+- Optimize the element edit workflow for broken links and mixed content
+- Manage status page updates directly from the Control Panel
