@@ -11,6 +11,8 @@
   - [Mixed Content](https://github.com/webhub-works/craft-ohdear/wiki/Reports#mixed-content)
   - [Certificate Health](https://github.com/webhub-works/craft-ohdear/wiki/Reports#certificate-health)
 - [Health Checks](https://github.com/webhub-works/craft-ohdear/wiki/Application-Health-Checks)
+  - [Built-in checks](https://github.com/webhubworks/craft-ohdear/wiki/Application-Health-Checks#enabling-built-in-checks)
+  - [Custom checks](https://github.com/webhubworks/craft-ohdear/wiki/Application-Health-Checks#custom-checks)
 - [Console commands](https://github.com/webhub-works/craft-ohdear/wiki/Console-commands)
   - [List maintenance periods]()
   - [Start/stop maintenance periods]()
