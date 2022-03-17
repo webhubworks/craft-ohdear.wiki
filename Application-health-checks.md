@@ -58,6 +58,8 @@ mkdir -p config/ohdear
 
 3. Finally, create a PHP class with the following content in that folder. You are free to return any instance of `CheckResult` from the `run()` method. You might refer to the implementation of the built-in checks for further guidance.
 
+Use this code template as a start:
+
 <details><summary>View code</summary>
 
 ```php
