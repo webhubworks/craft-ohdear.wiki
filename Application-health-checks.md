@@ -46,7 +46,7 @@ A check is a single class that extends the plugin's `Check` class. You can put y
 mkdir -p config/ohdear
 ```
 
-2. You have to tell Composer to auto-load that location by putting the following into your `composer.json`:
+2. You have to tell Composer to auto-load that location by putting the following into your `composer.json`. You might want to run `composer dump-autoload` after that.
 
 ```
   "autoload": {
