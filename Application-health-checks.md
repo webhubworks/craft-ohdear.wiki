@@ -15,7 +15,7 @@ To make use of the checks, you first have to grab the plugin config template and
 cp -n vendor/webhubworks/craft-ohdear/src/config.php config/ohdear.php
 ```
 
-In the template you'll find a usage example of a check. Make sure to uncomment these 4 lines:
+In the template you'll find a usage example of a check. Make sure to uncomment the 4 lines regarding the health checks:
 
 ```php
 use webhubworks\ohdear\health\checks\Check;
@@ -34,7 +34,7 @@ Most checks are configurable in some way, but all options have sensible defaults
 
 # Custom checks
 
-The plugin provides an API to create custom checks. Maybe you have an external service whose connection you want to check.
+The plugin provides an API to create custom checks.
 
 You may create your first own check in 4 steps.
 
@@ -56,7 +56,7 @@ mkdir -p config/ohdear
   },
 ```
 
-3. Finally, create a PHP class with the following content in that folder. You are free to return any instance of `CheckResult` from the `run()` method. You might refer to the implementation of the built-in checks for further guidance.
+3. Create a PHP class with the following content in that folder. You are free to return any instance of `CheckResult` from the `run()` method. You might refer to the implementation of the built-in checks for further guidance.
 
 Use this code template as a start:
 
@@ -96,4 +96,4 @@ class MyCustomCheck extends Check
 
 </details>
 
-4. Add that check to the plugin config with `ohdear\MyCustomCheck::new()`.
+4. Finally, add that check to the plugin config with `ohdear\MyCustomCheck::new()`.
