@@ -35,7 +35,7 @@ return [
 
 Most checks are configurable in some way, but all options have sensible defaults. Try to use your IDE auto-completion to discover other checks and their config options. For convenience, all checks are discoverable through the `Check` class.
 
-Setting up the Queue Health Check required an [additional step](https://github.com/webhubworks/craft-ohdear/wiki/Queue-Health-Check).
+Setting up the Queue Health Check requires an [additional step](https://github.com/webhubworks/craft-ohdear/wiki/Queue-Health-Check).
 
 # Custom checks
 
