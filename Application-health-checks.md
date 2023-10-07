@@ -10,6 +10,8 @@ The Oh Dear plugin comes with a couple of built-in health checks that are ready 
 - DevMode Check
 - SMTP Connection Settings (Coming soon)
 
+💡 Pro tip: You can view the results of the currently configured health checks on the "App-Health" page in the Control Panel Utilities.
+
 # Enabling built-in checks
 
 To make use of the checks, you first have to grab the plugin config template and put it into you `config/` folder. You may use this command:
