@@ -2,12 +2,13 @@ The Oh Dear plugin comes with a couple of built-in health checks that are ready 
 
 - Used Disk Space
 - Available Updates
-- Email Connection Settings
 - Failed Queue Jobs
 - Queue Health
 - Redis Connection
 - Server Requirements
-- and more...
+- Environment Check
+- DevMode Check
+- SMTP Connection Settings (Coming soon)
 
 # Enabling built-in checks
 
