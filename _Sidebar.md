@@ -12,6 +12,7 @@
   - [Certificate Health](https://github.com/webhub-works/craft-ohdear/wiki/Reports#certificate-health)
 - [Health Checks](https://github.com/webhub-works/craft-ohdear/wiki/Application-Health-Checks)
   - [Built-in checks](https://github.com/webhubworks/craft-ohdear/wiki/Application-Health-Checks#enabling-built-in-checks)
+  - [Queue Health](https://github.com/webhubworks/craft-ohdear/wiki/Queue-Health-Check)
   - [Custom checks](https://github.com/webhubworks/craft-ohdear/wiki/Application-Health-Checks#custom-checks)
 - [Console commands](https://github.com/webhub-works/craft-ohdear/wiki/Console-commands)
   - [List maintenance periods]()
